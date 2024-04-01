@@ -1,2 +1,2 @@
 # Fernando Pegoraro Bilia 
-### 
+### Cursando ciência da computação iniciada em janeiro de 2022, sendo essa a primeira faculdade cursada. Primeira experiência com computadores foi na adolescência, atravez de jogos, que sempre foi algo que havia meu interesse, fazendo assim entrar para a area da tecnologia.
