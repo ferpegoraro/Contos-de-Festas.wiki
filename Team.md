@@ -10,4 +10,4 @@
 ### Experiência Profissional: Participei ativamente no desenvolvimento de um software personalizado para um refletômetro de asfalto. Máquina que foi usada para medir a deformação e a integridade do asfalto em estradas e pistas. 
 
 ## Bruno Lauand Ferrão
-###
+### Moro em São Paulo, SP e estou cursando ciências da computação na Universidade Presbiteriana Mackenzie. Ingressei em Janeiro de 2022 logo após finalizar meu ensino médio. Optei por fazer este curso pois desde pequeno gostava de mexer em computadores e entender como funcionavam, então, decidi me aprofundar mais e me formar em bacharel nessa área.
