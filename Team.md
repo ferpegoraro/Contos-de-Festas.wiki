@@ -3,3 +3,9 @@
 
 # Daniel Reis Raske
 ### 
+
+# Mauricio Gabriel Gutierrez Garcia
+###
+
+# Bruno Lauand Ferrão
+###
