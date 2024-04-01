@@ -5,7 +5,9 @@
 ### Um entusiasta da tecnologia e estudante de ciência da computação apaixonado por desafios e inovação. Com uma mentalidade ávida por aprender, estou sempre em busca de novas formas de expandir meu conhecimento e aprimorar minhas habilidades.
 
 # Mauricio Gabriel Gutierrez Garcia
-###
+### Formação Acadêmica: Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie. Iniciei o curso no início de 2022. 
+### Paixão pela Tecnologia: Minha curiosidade na área de tecnologia surgiu desde muito jovem, motivada principalmente pelas histórias e experiências compartilhadas pelo meu avô. Ele me inspirou a explorar o mundo da computação e a buscar conhecimento constantemente.
+### Experiência Profissional: Participei ativamente no desenvolvimento de um software personalizado para um refletômetro de asfalto. Máquina que foi usada para medir a deformação e a integridade do asfalto em estradas e pistas. 
 
 # Bruno Lauand Ferrão
 ###
