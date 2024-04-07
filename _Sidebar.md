@@ -1,4 +1,4 @@
-**Contadores de Festas**
+**Contos de Festas**
 * [Home](https://github.com/ferpegoraro/Contadores-de-Festas/wiki/Home)
 * [Descrição](https://github.com/ferpegoraro/Contadores-de-Festas/wiki/Descrição)
 * [Team](https://github.com/ferpegoraro/Contadores-de-Festas/wiki/Team)
