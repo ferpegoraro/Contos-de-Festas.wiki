@@ -1,7 +1,7 @@
 ### Cadastro do cliente, Bem-vindo, Login, Tela inicial: Daniel
 ### Novos agendamentos, Pagamento, Chat: Fernando
 ### Agendamentos, Cancelar reserva, Avaliação ao buffet, Cadastro do buffet: Bruno
-### Tela inicial do buffet, Solicitações, Aviso de cancelamento, Agendamentos programados, Avaliação ao cliente: Daniel
+### Tela inicial do buffet, Solicitações, Aviso de cancelamento, Agendamentos programados, Avaliação ao cliente: Mauricio
 
 
 
