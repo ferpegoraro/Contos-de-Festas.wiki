@@ -2,8 +2,7 @@
 - Cadastrar-se na plataforma.
 - Busca do estilo de festa que deseja.
 - Busca os buffets mais próximos.
-- Informa a data e a disponibilidade
-- Solicita um orçamento.
+- Informa a data e o horário
 - Escolhe a forma de pagamento.
 - Efetua o pagamento.
 - Modificar as informações do perfil.
@@ -25,9 +24,7 @@
 ## Buffet
 - Cadastro na plataforma.
 - Diálogo com o cliente através da plataforma.
-- Determina o estilo de festa.
-- Determina o agendamento.
-- Recebe o pagamento(caso de reembolso, o dinheiro não será recebido).
+- Recebe o pagamento(caso de reembolso, o dinheiro não será recebido, a menos que o cliente não siga as regras de cancelamento).
 - Realiza o serviço.
 - Avalia o cliente.
 - Alteração do perfil.
