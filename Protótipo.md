@@ -1,63 +1,77 @@
+### Cadastro do cliente, Bem-vindo, Login, Tela inicial: Daniel
+### Novos agendamentos, Pagamento, Chat: Fernando
+### Agendamentos, Cancelar reserva, Avaliação ao buffet, Cadastro do buffet: Bruno
+### Tela inicial do buffet, Solicitações, Aviso de cancelamento, Agendamentos programados, Avaliação ao cliente: Daniel
+
+
+
 ## Bem-vindo
-![1- bem vindo](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/b5266067-a824-4de7-95c9-7741b7cd3e8f)
+![1](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/2ee8155a-0872-4b04-9fc7-f44880d3aea9)
+
 
 
 ## Cadastro do cliente
-![2-inicio do cadastro](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/a7b183f7-9877-4ebf-bf29-d01f1c089c55)
-![3-cadastro usuario](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/5e181433-25f6-436a-a8be-27804f34832d)
+![2](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/000eca1f-cb67-44b8-8395-176bb865ccbe)
+![3](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/9e8334f4-3697-4e42-ad5f-58713134d36f)
 
 ## Login
-![4- login](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/fae8765c-9583-4ef6-9966-22c9e84c1bc5)
+![4](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/5361d65a-3f73-4a62-bf08-a2cd8944bf4b)
 
 ## Tela inicial
-![5- tela inicial](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/3b93c60e-f5df-4177-9821-f9176064eb0d)
+![5](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/fe0f4f7b-3d5f-4dd9-bc85-6b805dcd7486)
+
 
 
 ## Novos agendamentos
-![6- novos agendamentos](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/8f922564-5b7c-4d30-af56-a713ddd3fd1f)
-![7- novos agendamentos part 2](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/526c7daf-5394-4a05-9ed7-3c2fbe7d2fb6)
-![8- novos agendamentos part3](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/c02c9d7d-53d6-4079-82b6-beece876a7c5)
-![9- novos agendamentos part 4](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/9ee2722a-6e12-402a-a239-ea8a46376189)
-![10- part5](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/25c7f7c4-f316-4dd6-a303-89e409fa45ff)
-
-
+![6](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/27df81c5-ef6a-4118-89e9-48d1a0db3caa)
+![7](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/e51bd123-5008-4ed8-8790-ef58757156ac)
+![8](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/7e20f746-5fd9-4ec4-8bac-617a8bd6ac33)
+![9](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/afadd129-d167-457c-ab40-4ebfc5abe542)
+![10](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/5e65b4d8-ce32-4b23-b9be-dbc4782cd021)
 
 
 ## Pagamento
-![11- pagamento](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/bb2ae66d-19e5-4a1a-8b2a-059c80516892)
-![12- pagamento aceito](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/19b6dd67-b1dc-4c28-a779-af2d558a397a)
+![11](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/608e2865-ed36-4fe6-8bdc-a2ccbde3cab3)
+![12](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/0ccf2293-bff4-4216-b294-bcfe301f89eb)
+
 
 ## Chat
-![13-chat com buffet](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/70d77507-b516-4d2d-bf9f-98af6ae4b387)
+![13](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/d764cc72-fde3-42c9-a82d-af4f154bfcd8)
 
 ## Agendamentos
-![14- agendamentos](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/06f0242b-0d54-49b7-a9fc-24b1ed2ccf80)
+![14](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/2fcda7ed-d86a-49aa-956f-6d625b38731b)
 
 ## Cancelar reserva
-![15- cancelamentos](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/300a1cbd-a5ab-48f6-b227-6d0de35388d3)
-![16_cancelado](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/720b89d7-5840-4fe3-87fc-54612d371498)
+![15](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/c210e106-67a1-4493-9d88-0a3d8edbecbf)
+![16](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/f03f182b-d883-47ec-afa5-2d5083494010)
+
 
 ## Avaliação ao buffet
-![17-avaliação ao buffet](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/08e83388-c3f3-417f-bacb-cc856a1ac50a)
+![17](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/43530a31-a453-4f5d-9bc0-d24402ff5504)
+
 
 ## Cadastro do buffet
-![18-cadastro do buffet](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/da053b34-19c6-4b89-ac68-db7e60b31ff4)
-![19- Cadastro do buffet part2](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/5161c850-3171-4a5f-bf6b-c92f20c47c64)
+![18](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/4c3f4883-e8e1-4a46-9947-fc2f72a6b70e)
+![19](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/aa6d96fd-d3a0-4012-8fef-8dca2c8d61c5)
+
 
 ## Tela inicial do buffet
-![20- tela inicial do buffet](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/b33fac35-f60e-43b1-add4-57b795f89d0b)
+![20](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/5bb1ca65-8d80-4225-a9c8-851e8f03f0ee)
 
 ## Solicitações
-![21-solicitação](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/899792b2-0406-446a-97e4-eb789b6644f6)
+![21](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/14a39e59-2728-4a32-984d-f9519ebef69f)
+
 
 ## Aviso de cancelamento 
-![22- cancelamento](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/d07e5ed9-f87f-43d5-9a51-18f9a75e7053)
+![22](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/7effe290-8e78-4065-8f42-169fb774eda9)
 
 ## Agendamentos programados
-![23- agendamento](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/9d1203e5-0e85-4e3c-9b9c-871f5778fbb3)
+![23](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/fb199db1-8ad5-46f6-8316-8201409856ed)
+
 
 ## Avaliação ao cliente
-![24- avaliação ao cliente ](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/812ec2da-9fba-4340-8f21-e8a1892fcc73)
+![24](https://github.com/ferpegoraro/Contos-de-Festas/assets/146961531/e8e90b31-a46e-446c-be62-a83305bb1ddc)
+
 
 
 
